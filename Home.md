@@ -15,4 +15,6 @@ This is a collection of notes, changelogs and articles for now.
 
 ## Articles
 
+* 1.1: [[HTTP/2 interface & DNS Firewall|HTTP-2-interface-&-DNS-firewall]]
+
 ## How to
