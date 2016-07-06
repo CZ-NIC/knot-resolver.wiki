@@ -49,7 +49,7 @@ worker_rss 135393280.000000
 
 The HTTP/2 module effectively deprecates the previous *tinyweb* experiment. Compared to that - other modules can add components on page, all static assets are served from memory (nothing touches disk), it's very efficient. The page is built with [Bootstrap3](http://getbootstrap.com) and bundles several libraries for graphing and input, although nothing prevents you from rolling [React](https://facebook.github.io/react/) components in own modules.
 
-It has interactive dashboard with metrics, up to 120 datapoints is kept in server for short-term history purposes (for more, you should use either Graphite-compatible TSDB or Prometheus).
+It has interactive dashboard with metrics, up to 120 datapoints is kept in server for short-term history purposes (for more, you should use either [Graphite-compatible](http://knot-resolver.readthedocs.io/en/latest/modules.html#graphite-module) TSDB or [Prometheus](http://knot-resolver.readthedocs.io/en/latest/modules.html#enabling-prometheus-metrics-endpoint)).
 
 ![Metrics graph](https://cloud.githubusercontent.com/assets/139311/16609021/6bb86190-4305-11e6-8c6d-8844e064b91c.gif)
 
@@ -98,4 +98,3 @@ The firewall module ties everything from inter-worker IPC to HTTP/2 together int
 There you have it, that's HTTP/2 and DNS Firewall in the 1.1 release. See the [Knot Resolver modules](http://knot-resolver.readthedocs.io/en/latest/modules.html) documentation for examples, guides and documentation. If you're a package maintainer, be sure to check the module pages for dependencies (the excellent [lua-http](https://luarocks.org/modules/daurnimator/http) and optional [lua-mmdb](https://luarocks.org/modules/daurnimator/mmdblua)).
 
 As always, Knot Resolver respects *"batteries included, but optional"* philosophy. Everything described here is optional and is not loaded at all unless specifically configured.
-
